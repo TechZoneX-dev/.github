@@ -3,7 +3,9 @@
 1. **Start from an issue.** Every change has a GitHub Issue. Use the issue forms and
    fill in the type, module and priority; add the audit and user-story references
    where they apply. Record decisions and progress as comments on the issue.
-2. **Branch** as `<type>/<issue-id>-<short-slug>`, for example `fix/142-login-timeout`.
+2. **Branch** as `<prefix>/<issue-id>-<short-slug>`, for example `fix/142-login-timeout`.
+   The issue's type decides the prefix: `fix/` for a bug; `feat/` for a feature, enhancement
+   or user story; `chore/` for a task or audit. Start the pull request title with the same word.
 3. **Commit** with [Conventional Commits](https://www.conventionalcommits.org/) and the
    issue ID, for example `fix(auth): handle expired sessions (#142)`.
 4. **Open a pull request** that says `Closes #142`, with test evidence. Never push
